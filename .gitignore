@@ -1,0 +1,8 @@
+build/
+*.o
+*.exe
+*.bmp
+.vscode/
+.idea/
+CMakeCache.txt
+CMakeFiles/
